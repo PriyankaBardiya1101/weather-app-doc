@@ -1,0 +1,51 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(to bottom, #74ABE2, #5563DE);
+  color: white;
+  text-align: center;
+  min-height: 100vh;
+  margin: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.container {
+  background: rgba(255, 255, 255, 0.15);
+  padding: 20px 30px;
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+  width: 90%;
+  max-width: 400px;
+}
+
+input {
+  padding: 10px;
+  width: 65%;
+  border: none;
+  border-radius: 8px;
+}
+
+button {
+  padding: 10px 15px;
+  border: none;
+  border-radius: 8px;
+  background: #FFD93D;
+  color: black;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.weather-card {
+  margin-top: 20px;
+  line-height: 1.8;
+}
+
+.hidden {
+  display: none;
+}
+
+.error {
+  color: #FFD93D;
+  margin-top: 10px;
+}
